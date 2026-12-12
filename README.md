@@ -89,3 +89,13 @@ it is not built, linked, or included in the binary package.
   is sample-rate dependent, and frequencies above Nyquist cannot be analyzed.
 - Stop detection in the custom editor requires the host to route standard VST3
   processor/controller messages. Generic host meter displays retain host behavior.
+
+## Dokumentationsabgleich (12.12.2026)
+
+**Repository-Zweck:** Projekt 03 · vajayjay — VST3-Audiovisualizer mit fünf frequenzabhängigen abstrakten Animationen und unverändertem Audio-Passthrough.
+
+**Erfasste Sprachen:** CMake, C++, Batchfile, PowerShell, Python, JavaScript, Lua, Shell. Der Dateibaum enthält 50 Dateien. Dies ist eine Bestandsaufnahme, kein Build- oder Laufzeitnachweis.
+
+**Plattformen:** Die oben dokumentierten Ziele und Einschränkungen bleiben maßgeblich; keine pauschale Flutter-Migration oder zusätzliche Plattformfreigabe.
+
+**Website/Hosting:** Keine Homepage in den Repository-Metadaten eingetragen; bestehende Hosting-Angaben oben bleiben maßgeblich.
